@@ -1,0 +1,85 @@
+body {
+    background-color: yellow;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+p {
+    color: darkgreen;
+}
+
+a {
+    color: darkred;
+}
+
+a:hover {
+    color: darkslateblue;
+}
+
+a:focus {
+    outline: 3px solid blue;
+}
+
+nav {
+    background-color: lightblue;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+main h1 {
+    color: red;
+    font-size: 50px;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: -1px 20px 40px orange;
+    transition: box-shadow 0.3s ease;
+}
+
+main:hover {
+    box-shadow: 10px 20px 40px green;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+article {
+    background-color: yellow;
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 20px;
+    border: 2px solid red;
+}
+
+article a:hover {
+    color: darkred;
+}
+
+article:hover {
+    background-color: rgb(188, 188, 21);
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+    main h1 {
+        font-size: 30px;
+    }
+}
